@@ -72,10 +72,11 @@ Cboe Global Markets is one of the world's largest exchange holding companies, op
 
 Everything profiled for Cboe Global Markets is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cboe/](https://apis.io/providers/cboe/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (3)
 
 - [Cboe LiveVol All Access API](https://apis.io/apis/cboe/cboe-livevol-all-access-api/) — The Cboe LiveVol All Access API is a REST API suite offering quote and trade details for equities and options via live, delayed, and historical endpoints.…
 - [Cboe Delayed Quotes API](https://apis.io/apis/cboe/cboe-delayed-quotes-api/) — Public, unauthenticated JSON endpoints served from cdn.cboe.com that back the delayed-quote pages on cboe.com. Provide delayed quotes and full option chains…
+- [Cboe Global Markets API](https://apis.io/apis/cboe/cboe-api/) — Cboe Global Markets API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
 
 ### Published properties
 
@@ -86,6 +87,25 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Model Context Protocol servers that expose the API to agents.
 
 - [cboe-livevol](https://apis.io/servers/cboe/cboe-livevol/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [PostConnectTokenRequest](https://apis.io/schemas/cboe/cboe-post-connect-token-request/)
+- [PostConnectTokenResponse](https://apis.io/schemas/cboe/cboe-post-connect-token-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Cboe Context](https://apis.io/jsonld/cboe/cboe-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Cboe Global Markets API Rules](https://apis.io/rules/cboe/cboe-rules/)
 
 #### Security (2)
 
