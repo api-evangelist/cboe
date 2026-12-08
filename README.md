@@ -91,26 +91,33 @@ Model Context Protocol servers that expose the API to agents.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Cboe Authentication](https://apis.io/security/cboe/cboe-authentication/)
-- [Cboe Domain Security](https://apis.io/security/cboe/cboe-domain-security/)
+- [Cboe Global Markets Authentication](https://apis.io/security/cboe/cboe-authentication/)
+- [Cboe Global Markets Domain Security](https://apis.io/security/cboe/cboe-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Cboe Scopes](https://apis.io/scopes/cboe/cboe-scopes/)
+- [Cboe Global Markets Scopes](https://apis.io/scopes/cboe/cboe-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Cboe Plans Pricing](https://apis.io/plans/cboe/cboe-plans-pricing/)
+- [Cboe Global Markets Plans Pricing](https://apis.io/plans/cboe/cboe-plans-pricing/)
+- [Cboe Global Markets Price Estimates](https://apis.io/plans/cboe/cboe-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Cboe Rate Limits](https://apis.io/rate-limits/cboe/cboe-rate-limits/)
+- [Cboe Global Markets Rate Limits](https://apis.io/rate-limits/cboe/cboe-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Cboe Global Markets Finops](https://apis.io/finops/cboe/cboe-finops/)
 
 ## Where to find this API
 
@@ -131,18 +138,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 49.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 6.5 |
+| Contract quality | 7.8 |
 | Contract governance | 18.2 |
-| Operational transparency | 63.2 |
+| Operational transparency | 57.1 |
 | Developer ergonomics | 64.3 |
-| Access clarity | 76.3 |
+| Access clarity | 72.3 |
 
-**Agent readiness 17.4** — agent-aware
+**Agent readiness 17.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -167,8 +174,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 38.0** — Securities & Market Data
+**Regulatory alignment 32.4** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cboe/](https://apis.io/providers/cboe/).
 
